@@ -1,0 +1,13 @@
+{
+  "name": "postpilot",
+  "private": true,
+  "description": "AI-powered social media content & publishing automation platform",
+  "scripts": {
+    "install:all": "npm --prefix server ci && npm --prefix web ci",
+    "dev:api": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix web run build && npm --prefix server run build && rm -rf server/public && cp -r web/dist server/public",
+    "start": "cd server && node dist/server.js"
+  }
+}
