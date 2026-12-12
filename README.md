@@ -4,7 +4,7 @@ PostPilot lets a business generate Facebook and Instagram posts with AI. A perso
 
 | | |
 |---|---|
-| **Live app** | `https://<your-app>.onrender.com` ← replace after deploying |
+| **Live app** | https://postpilot-hcpi.onrender.com (free Render instance — first load after idle can take ~50 s) |
 | **Demo login** | `demo@postpilot.app` / `Demo@1234` (pre-filled on the login page) |
 | **Queue inspector** | `/admin/queues` (Bull Board, basic auth: `admin` / value of `BULL_BOARD_PASSWORD`) |
 | **Health** | `/api/health` → Postgres + Redis status |
